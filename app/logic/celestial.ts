@@ -2,7 +2,7 @@ import fs from 'fs';
 
 require('dotenv').config();
 
-const CLIENT_API_VERSION = 35;
+const CLIENT_API_VERSION = 36;
 
 export interface CelestialMarketData {
     action: 'ephemeral';

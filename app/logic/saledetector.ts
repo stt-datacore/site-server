@@ -4,7 +4,7 @@ import { getBeamableStore } from './stttools';
 
 require('dotenv').config();
 
-const CLIENT_API_VERSION = 35;
+const CLIENT_API_VERSION = 36;
 
 
 export interface SaleData {
