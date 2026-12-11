@@ -69,7 +69,7 @@ export class PlayerResources extends PlayerResourceBase {
 
         if (!startDate) {
             startDate = new Date();
-            startDate.setDate(startDate.getDate() - 365);
+            startDate.setDate(startDate.getDate() - 90);
         }
 
         endDate ??= new Date();
